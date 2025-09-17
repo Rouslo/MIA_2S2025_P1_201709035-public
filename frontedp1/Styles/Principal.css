@@ -1,0 +1,100 @@
+body{
+    /*background: #3494E6;  /* fallback for old browsers */
+    /*background: -webkit-linear-gradient(to left, #000000, darkslategray);  /* Chrome 10-25, Safari 5.1-6 */
+    /*background: linear-gradient(to left, #000000, darkslategray); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    background: linear-gradient(90deg, black, rgb(64, 107, 107));
+    background-size: 150% 150%;
+    animation: gradientAnimation 2s infinite alternate;
+
+    /*background-size: cover;*/
+    /*background-repeat: no-repeat;*/
+    /*background-attachment: fixed;   */
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+/*Ordenado de afuera hacia adentro*/
+p{    
+    margin: 5px 0px 0px 0px; /*Arriba derecha abajo izquierda*/
+    border: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.entrada{
+    height: 370px; /*alto*/ 
+    width: 870px;  /**/
+    resize: none;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size:large;
+    border-color: aliceblue;
+}
+
+.salida{
+    height: 150px; /*alto*/ 
+    width: 870px;  /**/
+    resize: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:large;
+    border-color: aliceblue;
+    color: aqua;
+    font-weight: bold;
+    text-align: center;
+}
+
+.contenedorEjecutar{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+
+    display: flex;
+    justify-content:center;
+    gap: 5px; /* Espacio entre los elementos flexibles */
+}
+
+.button{
+    border-radius: 15px;
+    border: 2px solid transparent;
+    padding: 0.2em 0.5em;
+    font-size: 1.4em;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: #1a1a1a;
+    cursor: pointer;
+    transition: border-color 0.25s;
+    padding-bottom: 11px;
+    padding-top: 11px;
+    
+}
+
+button:hover {
+    border-color: #ffffff;
+    background-color:darkslategray;
+    transition: background-color 0.25s;
+}
+button:focus,
+button:focus-visible {
+    outline: 4px auto -webkit-focus-ring-color;
+}
+
+
+.h1 {
+    color:aliceblue;
+    font-size: 2.2em;
+    line-height: 1.1;
+}
+
+.h2 {
+    color:aliceblue;
+    font-size: 3.5em;
+    line-height: 1.1;
+    font-family: 'Times New Roman', Times, serif;
+}
